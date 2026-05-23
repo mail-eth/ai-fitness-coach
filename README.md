@@ -7,7 +7,6 @@ Personalized workout and nutrition planning using Xiaomi MiMo
 - Powered by Xiaomi MiMo API
 - Simple and intuitive interface
 - Real-time processing
-- Token consumption: 250K tokens/day
 
 ## 🚀 Quick Start
 
